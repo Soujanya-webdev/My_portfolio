@@ -1,6 +1,6 @@
 'use client'
 import { assets } from '@/assets/assets'
-import Image from 'next/image'
+import Image from 'next/image' 
 import React, { useRef } from 'react'
 
 const Navbar = () => {
@@ -73,14 +73,3 @@ const Navbar = () => {
 export default Navbar
 
 
-// import React from 'react' 
-
-// const Navbar = () => {
-//     return (
-//         <div>
-
-//         </div>
-//     )
-// }
-
-// export default Navbar
